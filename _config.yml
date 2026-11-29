@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Chung-Yuan Liang"
 title_separator          : "-"
 name                     : &name "Chung-Yuan Liang"
-description              : &description "personal description"
+description              : &description "Environmental engineering, water modeling, geospatial data science, high-performance computing, and machine learning."
 url                      : https://cyliang368.github.io 
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "cyliang368/cyliang368.github.io"
@@ -24,10 +24,10 @@ author:
   avatar           : "profile.jpeg"
   name             : "Chung-Yuan Liang"
   pronouns         : "he/him"  
-  bio              : "Ph.D. Candidate in Civil Engineering & MS in Computer Engineering @ Purdue"
-  location         : "West Lafayette, IN, USA"
-  employer         : "Purdue University"
-  uri              : "http://cyliang368.github.io"
+  bio              : "Environmental Engineer at GSI Environmental | Ph.D., Civil Engineering | Scientific computing, GIS & machine learning"
+  location         : "Emeryville, CA, USA"
+  employer         : "GSI Environmental Inc."
+  uri              : "https://cyliang368.github.io"
   email            : "cyliang368@gmail.com" 
 
   # Academic websites
@@ -156,6 +156,7 @@ include:
   - _pages
   - files
 exclude:
+  - references
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
